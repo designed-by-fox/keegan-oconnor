@@ -78,6 +78,12 @@ nav ul a:hover,nav ul a:focus-visible{opacity:1;text-decoration:underline;text-u
 .gigs b{display:block;font-weight:600}
 .gigs span{color:var(--soft);font-size:15px}
 
+.plan{background:var(--panel)}
+.months{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:2px solid var(--ink)}
+.months li{padding:16px 16px 18px 0;border-bottom:1px solid var(--line);display:grid;gap:6px;align-content:start}
+.months b{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:22px;color:var(--accent)}
+@media(max-width:1000px){.months{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.months{grid-template-columns:minmax(0,1fr)}.months li{grid-template-columns:7em minmax(0,1fr);padding-right:0}}
 .contact{background:var(--stage);color:#fff}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
 .contact p{color:#ffe9e2}
@@ -100,6 +106,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;p
       <li><a href="#about">About</a></li>
       <li><a href="#listen">Listen</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#plan">Plan</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -232,6 +239,21 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;p
         <li><span class="d">Butler</span><span><b>Passed upper divisional</b><span>School of Music</span></span></li>
       </ul>
     </div>
+  </div>
+</section>
+
+<section class="band plan" id="plan">
+  <div class="wrap">
+    <h2>Six-month plan</h2>
+    <p style="margin-top:14px">Keegan's goals for the first half of 2027, from choosing a direction in psychology through his junior recital and into the summer.</p>
+    <ol class="months">
+      <li><b>January</b><span>Decide which area of psychology to focus on, and why.</span></li>
+      <li><b>February</b><span>Start researching graduate schools for a master's in psychology.</span></li>
+      <li><b>March</b><span>Begin applying to graduate schools.</span></li>
+      <li><b>April</b><span>Perform his junior year trombone recital.</span></li>
+      <li><b>May</b><span>Finish his junior year at Butler and look for a summer job.</span></li>
+      <li><b>June</b><span>Work his summer job.</span></li>
+    </ol>
   </div>
 </section>
 
