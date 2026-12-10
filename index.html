@@ -48,8 +48,11 @@ nav ul a:hover,nav ul a:focus-visible{opacity:1;text-decoration:underline;text-u
 .horn{display:block;width:100%;height:clamp(200px,30vw,360px);margin-top:10px}
 .floor{height:26px;background:var(--stage2)}
 
-.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:stretch}
 .about .lead{font-size:clamp(19px,2vw,22px);line-height:1.5}
+.side{display:flex}
+.photo{display:block;width:100%;height:100%;min-height:420px;object-fit:cover;object-position:50% 35%;border-radius:14px;background:#1a1530}
+.about .facts{margin-top:28px}
 .facts{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
 .facts dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0}
 .facts dt{color:var(--soft);font-size:14px;padding-top:2px}
@@ -69,6 +72,7 @@ nav ul a:hover,nav ul a:focus-visible{opacity:1;text-decoration:underline;text-u
 .rep li i{font-style:normal;color:var(--soft);white-space:nowrap}
 .gigs{list-style:none;margin:22px 0 0;padding:0;border-top:2px solid var(--ink)}
 .gigs li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.gigs h3+.gigs{margin-top:12px}
 .gigs .d{font-family:"Young Serif",Georgia,serif;font-size:20px;line-height:1.1;color:var(--accent);white-space:nowrap}
 .gigs .d small{display:block;font-family:"Instrument Sans",sans-serif;font-size:13px;color:var(--soft)}
 .gigs b{display:block;font-weight:600}
@@ -83,7 +87,7 @@ nav ul a:hover,nav ul a:focus-visible{opacity:1;text-decoration:underline;text-u
 footer{background:var(--stage2);color:#ffd9cf;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:18px max(5vw,16px)}
 
-@media(max-width:800px){.about,.program,.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:800px){.about,.program,.contact .wrap{grid-template-columns:minmax(0,1fr)}.side{order:-1}.photo{height:auto;aspect-ratio:4/5;min-height:0}}
 @media(max-width:600px){nav ul{gap:0 16px}nav ul a{font-size:14px}.horn{height:190px}}
 </style>
 </head>
@@ -95,7 +99,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;p
     <ul>
       <li><a href="#about">About</a></li>
       <li><a href="#listen">Listen</a></li>
-      <li><a href="#program">Repertoire</a></li>
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -104,9 +108,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;p
 <header class="hero" id="top">
   <div class="wrap">
     <h1>Keegan O'Connor</h1>
-    <p class="sub">Trombonist and music student at Butler University in Indianapolis, playing in orchestra, wind ensemble and jazz settings.</p>
+    <p class="sub">Indianapolis bass trombonist studying music at Butler University, at home in wind ensemble, orchestra and jazz.</p>
     <div class="cta">
-      <a class="btn solid" href="#listen">Hear him play</a>
+      <a class="btn solid" href="#listen">Watch him play</a>
       <a class="btn" href="#contact">Book or get in touch</a>
     </div>
   </div>
@@ -161,80 +165,84 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;p
   <div class="wrap about">
     <div>
       <h2>About Keegan</h2>
-      <p class="lead" style="margin-top:20px">Keegan is a trombonist studying music at Butler University. He loves the full range of what the instrument can do, from a big orchestral chorale to a lyrical solo line to the back row of a swinging big band.</p>
-      <p>He started playing in middle school band and hasn't put the horn down since. At Butler he performs with the school's ensembles, plays in chamber groups, and is available for gigs around Indianapolis: weddings, church services, pit orchestras and brass quintet work.</p>
-      <p class="sample">Sample text. Swap in Keegan's own story, teachers and goals.</p>
-    </div>
-    <aside class="facts" aria-label="Quick facts">
+      <p class="lead" style="margin-top:20px">Keegan is a trombonist based in Indianapolis who focuses mainly on bass trombone. He's working toward a BA in Music at Butler University, where he studies with Jared Rodin.</p>
+      <p>He has performed all over Indiana and in St. Louis and New York, and has traveled as far as Ireland to play. At Butler he has played with the Wind Ensemble, Jazz Ensemble and Symphonic Orchestra, at events like the university's Rejoice concert, commencement, and the Latin and Swing dance nights. He also performs with his fellow trombone students in the studio recitals, and he has passed his upper divisional in music.</p>
+      <p>Before Butler, Keegan played at Noblesville High School. He was principal trombone in the Orchestra and Wind Ensemble, third trombone in Jazz 1 (the top jazz ensemble), a student leader in Jazz 6, bass trombonist for the Show Choir Band, and a marching band section leader his junior and senior years. At the Pendleton Jazz Festival he won an Outstanding Solo Performance award.</p>
+      <aside class="facts" aria-label="Quick facts">
       <dl>
-        <dt>Instrument</dt><dd>Tenor trombone</dd>
-        <dt>School</dt><dd>Butler University, Indianapolis</dd>
-        <dt>Studying</dt><dd>Music performance</dd>
-        <dt>Class of</dt><dd>2029</dd>
-        <dt>Available for</dt><dd>Weddings, services, pit, quintet, big band</dd>
+        <dt>Instrument</dt><dd>Bass trombone</dd>
+        <dt>School</dt><dd>Butler University</dd>
+        <dt>Degree</dt><dd>BA in Music</dd>
+        <dt>Teacher</dt><dd>Jared Rodin</dd>
         <dt>Based in</dt><dd>Indianapolis, IN</dd>
       </dl>
-      <p class="sample" style="margin-bottom:0">Degree and class year are placeholders.</p>
     </aside>
+    </div>
+    <div class="side">
+      <img class="photo" src="keegan.jpg" alt="Keegan O'Connor in a vintage track jacket and scarf, lit in blue" width="900" height="1200">
+    </div>
   </div>
 </section>
 
 <section class="band listen" id="listen">
   <div class="wrap">
-    <h2>Listen</h2>
+    <h2>Watch him play</h2>
     <div class="tracks">
-      <a class="track" href="https://www.youtube.com/" target="_blank" rel="noopener">
+      <a class="track" href="https://flyrail.butlerartscenter.org/butler-university-school-of-music-student-recitals/season:13/events/11-30-low-brass-studio-recital" target="_blank" rel="noopener">
         <span class="play" aria-hidden="true"><svg width="20" height="22" viewBox="0 0 20 22"><path d="M2 1 L19 11 L2 21 Z" fill="#fff"/></svg></span>
-        <span><b>Rimsky-Korsakov, Trombone Concerto</b><span>Mvt. I, studio recital</span></span>
+        <span><b>Low Brass Studio Recital</b><span>Nov 30. Keegan comes on at 36:59</span></span>
       </a>
-      <a class="track" href="https://www.youtube.com/" target="_blank" rel="noopener">
+      <a class="track" href="https://flyrail.butlerartscenter.org/butler-university-school-of-music-student-recitals/season:11/events/12-1-trombone-studio-recital" target="_blank" rel="noopener">
         <span class="play" aria-hidden="true"><svg width="20" height="22" viewBox="0 0 20 22"><path d="M2 1 L19 11 L2 21 Z" fill="#fff"/></svg></span>
-        <span><b>Guilmant, Morceau Symphonique</b><span>Jury performance</span></span>
+        <span><b>Trombone Studio Recital</b><span>Dec 1. Keegan comes on at 35:10</span></span>
       </a>
-      <a class="track" href="https://www.youtube.com/" target="_blank" rel="noopener">
+      <a class="track" href="https://flyrail.butlerartscenter.org/events/2-27-butler-symphony-orchestra" target="_blank" rel="noopener">
         <span class="play" aria-hidden="true"><svg width="20" height="22" viewBox="0 0 20 22"><path d="M2 1 L19 11 L2 21 Z" fill="#fff"/></svg></span>
-        <span><b>"Body and Soul"</b><span>Jazz combo, ballad feature</span></span>
+        <span><b>Butler Symphony Orchestra</b><span>Feb 27 concert</span></span>
+      </a>
+      <a class="track" href="https://flyrail.butlerartscenter.org/music-at-butler-presents/season:8/videos/10-6-butleruniversity-wind-ensemble" target="_blank" rel="noopener">
+        <span class="play" aria-hidden="true"><svg width="20" height="22" viewBox="0 0 20 22"><path d="M2 1 L19 11 L2 21 Z" fill="#fff"/></svg></span>
+        <span><b>Butler University Wind Ensemble</b><span>Oct 6 concert</span></span>
       </a>
     </div>
-    <p class="sample">Sample recordings. Each card links out, so point them at Keegan's YouTube, SoundCloud or Drive videos.</p>
+    <p class="sample">Videos are hosted by the Butler Arts Center and open in a new tab.</p>
   </div>
 </section>
 
-<section class="band" id="program">
+<section class="band" id="experience">
   <div class="wrap program">
     <div>
-      <h2>Repertoire</h2>
+      <h2>Ensembles</h2>
       <ul class="rep">
-        <li><span>Concerto for Trombone</span><i>Rimsky-Korsakov</i></li>
-        <li><span>Morceau Symphonique</span><i>Guilmant</i></li>
-        <li><span>Concertino, Op. 4</span><i>David</i></li>
-        <li><span>Cavatine, Op. 144</span><i>Saint-Saëns</i></li>
-        <li><span>Sonata for Trombone</span><i>Hindemith</i></li>
-        <li><span>Boléro, trombone solo</span><i>Ravel</i></li>
+        <li><span>Butler University Wind Ensemble</span><i>Fall 2024 – Fall 2026</i></li>
+        <li><span>Butler University Symphonic Orchestra</span><i>Spring 2026</i></li>
+        <li><span>Butler University Jazz Ensemble</span><i>Spring 2026</i></li>
+        <li><span>Butler University Latin Jazz Combo</span><i>Fall 2024</i></li>
+        <li><span>Noblesville HS Jazz 1, Wind Ensemble, Orchestra</span><i>High school</i></li>
       </ul>
     </div>
     <div>
-      <h2>Performances</h2>
+      <h2>Coming up</h2>
       <ul class="gigs">
-        <li><span class="d">Dec 4<small>2026</small></span><span><b>Winter ensemble concert</b><span>Butler University, Indianapolis</span></span></li>
-        <li><span class="d">Feb 12<small>2027</small></span><span><b>Studio trombone recital</b><span>Butler University, Indianapolis</span></span></li>
-        <li><span class="d">Apr 18<small>2027</small></span><span><b>Spring jazz night</b><span>Indianapolis</span></span></li>
+        <li><span class="d">April<small>2027</small></span><span><b>Junior trombone recital</b><span>Butler University, Indianapolis</span></span></li>
+      </ul>
+      <h3 style="margin-top:36px">Recognition</h3>
+      <ul class="gigs">
+        <li><span class="d">Award</span><span><b>Outstanding Solo Performance</b><span>Pendleton Jazz Festival</span></span></li>
+        <li><span class="d">Butler</span><span><b>Passed upper divisional</b><span>School of Music</span></span></li>
       </ul>
     </div>
   </div>
-  <div class="wrap"><p class="sample">Sample repertoire and dates. Replace with what Keegan has actually played and has coming up.</p></div>
 </section>
 
 <section class="band contact" id="contact">
   <div class="wrap">
     <div>
       <h2>Book Keegan</h2>
-      <p style="margin-top:16px">For gigs, lessons, sub work or collaborations, send a note with the date, location and what you need. He'll get back to you within a couple of days.</p>
+      <p style="margin-top:16px">For gigs, sub work, lessons or collaborations, send a note with the date, location and what you need.</p>
     </div>
     <div class="lines">
-      <a href="mailto:keegan.oconnor@example.com" id="em">keegan.oconnor@example.com</a>
-      <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+      <a href="mailto:quietdown55@gmail.com" id="em">quietdown55@gmail.com</a>
       <button class="btn copy" id="copy" type="button">Copy email</button>
     </div>
   </div>
@@ -243,7 +251,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;p
 <footer>
   <div class="wrap">
     <span>© 2026 Keegan O'Connor</span>
-    <span>Contact details shown are placeholders.</span>
+    <span>Indianapolis, Indiana</span>
   </div>
 </footer>
 
